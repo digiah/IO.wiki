@@ -5,4 +5,4 @@ Here is an overarching map:
 ![i/o](http://dahi.manoa.hawaii.edu/io/images/IO.png)
 
 And here is a map of the workflow within it:
-![i/o-do](http://dahi.manoa.hawaii.edu/io/images/IO-do.png)
+[![i/o-do](http://dahi.manoa.hawaii.edu/io/images/IO-do.png)](https://camo.githubusercontent.com/6fdbbbe5ce4e3f3b2708727fd27f24729a540b64/687474703a2f2f646168692e6d616e6f612e6861776169692e6564752f696f2f696d616765732f494f2d646f2e706e67)
