@@ -1,2 +1,8 @@
 
-This might eventually become the place for IO's documentation wiki.  For now I want to just make some links to various things that might be useful.  The first is [[visual programming]].  
+I/O is the overarching concept of reusability at DAHI.  What it means is that in the design phase we consider ways that the design can be created as a reusable module that can serve as an input and output for other IO modules. [[visual programming]] provides an excellent way to go about this.  
+
+Here is an overarching map:
+![i/o](http://dahi.manoa.hawaii.edu/io/images/IO.png)
+
+And here is a map of the workflow within it:
+![i/o-do](http://dahi.manoa.hawaii.edu/io/images/IO-do.png)
